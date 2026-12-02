@@ -3,13 +3,15 @@
 <p align="center">面向 Android 的行动助手：对话、后台虚拟屏、自动任务与可审批的经验学习。</p>
 <p align="center"><strong>简体中文</strong> | <a href="README_EN.md">English</a></p>
 <p align="center">
-  <a href="https://github.com/ByteJuno/Theta">源码</a> ·
-  <a href="https://github.com/ByteJuno/Theta/issues">问题反馈</a> ·
+  <a href="https://github.com/ByteJuno/Eta">源码</a> ·
+  <a href="https://github.com/ByteJuno/Eta/issues">问题反馈</a> ·
   <a href="#开始使用">开始使用</a> ·
   <a href="#文档">文档</a>
 </p>
 
 Theta 是 ByteJuno 基于 [Mangi-11/Eta](https://github.com/Mangi-11/Eta) 持续开发的独立衍生项目，**不是 Eta 官方版本**。名称取自 Eta（η）之后的希腊字母 Theta（θ），代表在上游基础上继续探索手机助手的使用体验，不代表官方继任关系。
+
+> 另见全新编写的插件化架构重构仓库：[ByteJuno/Theta](https://github.com/ByteJuno/Theta)（MIT 许可，当前处于工程骨架阶段，与本仓库代码独立）。
 
 它既能回答问题，也能通过工具处理文件、读取所需的设备信息、操作应用并执行任务。项目重点是让这些能力更适合日常使用：多个会话独立推进、后台屏幕可查看和接管、任务有执行记录、学到的经验由你决定是否保存。
 
@@ -74,7 +76,7 @@ Theta 是 ByteJuno 基于 [Mangi-11/Eta](https://github.com/Mangi-11/Eta) 持续
 
 ### 获取与构建
 
-本仓库目前不提供公开 APK 下载入口。开发构建由维护者在 [GitHub Actions](https://github.com/ByteJuno/Theta/actions) 中，按需从 `main` 手动运行；普通 `main` 推送不自动构建。构建成功也不等于已完成真机验收。
+本仓库目前不提供公开 APK 下载入口。开发构建由维护者在 [GitHub Actions](https://github.com/ByteJuno/Eta/actions) 中，按需从 `main` 手动运行；普通 `main` 推送不自动构建。构建成功也不等于已完成真机验收。
 
 构建工作流目前仍叫 **Eta Build**，APK 文件名仍沿用 `Eta-v…apk`，这是构建兼容命名，不代表包名仍是 Eta。请核对构建提交、应用包名及签名，不要仅凭文件名判断。完整流程见[构建与发布约定](.github/RELEASING.md)。
 
@@ -82,7 +84,7 @@ Theta 是 ByteJuno 基于 [Mangi-11/Eta](https://github.com/Mangi-11/Eta) 持续
 
 | 项目 | Theta |
 | --- | --- |
-| GitHub 仓库 | `ByteJuno/Theta` |
+| GitHub 仓库 | `ByteJuno/Eta` |
 | 应用显示名称 | Theta |
 | 应用包名 | `io.github.bytejuno.theta` |
 | 与旧 Eta 的关系 | 独立安装，可并存，不是覆盖升级 |
@@ -131,7 +133,7 @@ Theta 是 ByteJuno 基于 [Mangi-11/Eta](https://github.com/Mangi-11/Eta) 持续
 
 ## 反馈与开发
 
-Theta 的问题请提交至 [ByteJuno/Theta Issues](https://github.com/ByteJuno/Theta/issues)，不要把 fork 独有的问题直接发到上游。请注明版本或提交号、Android / ROM、Root / LSPosed 状态、复现步骤与脱敏日志。
+Theta 的问题请提交至 [ByteJuno/Eta Issues](https://github.com/ByteJuno/Eta/issues)，不要把 fork 独有的问题直接发到上游。请注明版本或提交号、Android / ROM、Root / LSPosed 状态、复现步骤与脱敏日志。
 
 开发约定见 [AGENTS.md](AGENTS.md)：改动应有对应回归测试，编译、单元测试、Lint 和 APK 打包按仓库约定在 GitHub Actions 执行。未构建、未测试或未真机验证的内容必须明确标注。
 

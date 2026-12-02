@@ -3,13 +3,15 @@
 <p align="center">An Android action assistant with conversations, a background virtual display, automation, and reviewed experience learning.</p>
 <p align="center"><a href="README.md">简体中文</a> | <strong>English</strong></p>
 <p align="center">
-  <a href="https://github.com/ByteJuno/Theta">Source</a> ·
-  <a href="https://github.com/ByteJuno/Theta/issues">Issues</a> ·
+  <a href="https://github.com/ByteJuno/Eta">Source</a> ·
+  <a href="https://github.com/ByteJuno/Eta/issues">Issues</a> ·
   <a href="#getting-started">Getting started</a> ·
   <a href="#documentation">Documentation</a>
 </p>
 
 Theta is an independent derivative of [Mangi-11/Eta](https://github.com/Mangi-11/Eta), developed by ByteJuno. **It is not an official Eta release.** Theta (θ) follows Eta (η) in the Greek alphabet: a reference to building on upstream work, not a claim of official succession. Its Chinese name is 西塔.
+
+> See also the clean-room, plugin-based rewrite at [ByteJuno/Theta](https://github.com/ByteJuno/Theta) (MIT-licensed project skeleton, independent codebase).
 
 Beyond answering questions, Theta can use tools to work with files, access relevant device information, operate apps, and execute tasks. The focus is everyday usability: independent conversations, visible and interruptible background interaction, execution records, and your control over which learned experiences are saved.
 
@@ -74,7 +76,7 @@ See [device support and permissions](docs/ROOTLESS_SUPPORT.md) and [HyperOS inte
 
 ### Builds and availability
 
-This repository currently provides no public APK download entry. Maintainers can manually build `main` through [GitHub Actions](https://github.com/ByteJuno/Theta/actions). Ordinary pushes to `main` do not automatically build. A successful build is not device acceptance testing.
+This repository currently provides no public APK download entry. Maintainers can manually build `main` through [GitHub Actions](https://github.com/ByteJuno/Eta/actions). Ordinary pushes to `main` do not automatically build. A successful build is not device acceptance testing.
 
 The workflow is still named **Eta Build**, and APK filenames still follow `Eta-v…apk`. These are retained build conventions, not the application ID. Check the source commit, application ID, and signing certificate rather than relying on filenames. See [building and releases](.github/RELEASING.md).
 
@@ -82,7 +84,7 @@ The workflow is still named **Eta Build**, and APK filenames still follow `Eta-v
 
 | Item | Theta |
 | --- | --- |
-| Repository | `ByteJuno/Theta` |
+| Repository | `ByteJuno/Eta` |
 | App display name | Theta |
 | Application ID | `io.github.bytejuno.theta` |
 | Relationship to Eta | Separate installation; can coexist, not an in-place upgrade |
@@ -133,7 +135,7 @@ Some technical documentation retains the historical Eta name, as do internal cla
 
 ## Feedback and development
 
-Report Theta issues to [ByteJuno/Theta Issues](https://github.com/ByteJuno/Theta/issues), rather than sending fork-specific problems directly upstream. Include the version or commit, Android / ROM, Root / LSPosed setup, reproduction steps, and redacted logs.
+Report Theta issues to [ByteJuno/Eta Issues](https://github.com/ByteJuno/Eta/issues), rather than sending fork-specific problems directly upstream. Include the version or commit, Android / ROM, Root / LSPosed setup, reproduction steps, and redacted logs.
 
 See [AGENTS.md](AGENTS.md) for development conventions. Changes should include regression tests. Compilation, unit tests, Lint, and APK packaging follow the repository's GitHub Actions workflow. Clearly identify anything not built, tested, or verified on a device.
 
